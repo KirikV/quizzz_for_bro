@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">quizzz_for_bro</string>
+    <string name="button_skip">Пропустить по ебальничку</string>
+    <string name="correct">Заебца</string>
+    <string name="hint_for_specific_questions">Введите Ваш ответ</string>
+</resources>
